@@ -8,6 +8,26 @@ AI drafts sound empty because the AI did not know what happened, and it does not
 
 The style note is a small file on your computer. It does not train the AI model.
 
+## How it did in a test
+
+Five new texts for five made-up people. Two AI judges scored every version without knowing which was which.
+
+| Out of 10 | Overall | Voice | Judges' first choice |
+|---|---|---|---|
+| Ask first, with a style note (draft 5) | 8.20 | 8.00 | 5 of 10 |
+| Ask first, without a style note (draft 4) | 8.16 | 5.95 | 3 of 10 |
+| Aboudjem's humanizer 0.8.5 | 6.89 | 5.10 | 2 of 10 |
+| blader's Humanizer 5.0.2 | 5.70 | 3.30 | 0 of 10 |
+
+Please read these with the scores:
+
+- **Only ask-first saw how the five people write**, because it is the only one of the three that asked for samples. The voice score shows what that step adds. It does not show that our writing rules are better. They are Aboudjem's rules. Aboudjem's skill can also read a style file if you write one yourself, and I did not test it that way.
+- **Given our questions and the answers, Aboudjem's skill scored as well as ours or a little better** in four earlier rounds. The gain comes from asking first.
+- **The version here has small changes that have not been scored.** Draft 5 wrote too short with a style note and dropped an apology and some offers of help. The skill now keeps them, and drops lines that could be on any greeting card.
+- It is a small test: five texts, one writing model and AI judges. Claude helped to write the skill and ran the test. No people have judged it yet.
+
+All five rounds, including the two that did not go our way, are in [`test/RESULTS.md`](test/RESULTS.md).
+
 ## What it looks like
 
 This is one of the test texts, written by draft 4 of the skill, before it could learn a style. The person is made up.
@@ -72,26 +92,6 @@ git clone https://github.com/hi5shrenik/ask-first ~/.claude/skills/ask-first
 Then paste a draft and say "use ask-first on this". You can answer "skip" to any question.
 
 In other AI tools, give the tool `SKILL.md` and `rewrite/RULES.md` together. I have not tested it outside Claude.
-
-## How it did in a test
-
-Five new texts for five made-up people. Two AI judges scored every version without knowing which was which, and a third AI checked the facts. This is draft 5 of the skill.
-
-| Out of 10 | Overall | Voice | Judges' first choice |
-|---|---|---|---|
-| Ask first, with a style note | 8.20 | 8.00 | 5 of 10 |
-| Ask first, without a style note (draft 4) | 8.16 | 5.95 | 3 of 10 |
-| Aboudjem's humanizer 0.8.5 | 6.89 | 5.10 | 2 of 10 |
-| blader's Humanizer 5.0.2 | 5.70 | 3.30 | 0 of 10 |
-
-Please read these with the scores:
-
-- **Only ask-first saw how the five people write**, because it is the only one of the three that asked for samples. The voice score shows what that step adds. It does not show that our writing rules are better. They are Aboudjem's rules. Aboudjem's skill can also read a style file if you write one yourself, and I did not test it that way.
-- **Given our questions and the answers, Aboudjem's skill scored as well as ours or a little better** in four earlier rounds. The gain comes from asking first.
-- **The version here has one change that has not been tested.** With a style note, draft 5 wrote too short and dropped an apology and some offers of help. The skill now tells it to keep them.
-- It is a small test: five texts, one writing model and AI judges. Claude helped to write the skill and ran the test. No people have judged it yet.
-
-All the rounds, including the two that did not go our way, are in [`test/RESULTS.md`](test/RESULTS.md).
 
 ## Credit
 
