@@ -41,7 +41,11 @@ Scores from different rounds should not be compared, because the texts are diffe
 
 ## The version in this repo
 
-It is draft 5 with one change to step 3, made after the test and **not tested**. With a style note, draft 5 wrote too short: it dropped an apology, some kind words and some offers of help, and it did not explain the tokens in text 5. The fact checker listed 12 small differences for it, against 7 for draft 4, 3 for Aboudjem's and 0 for blader's. The skill now says that the style note changes how a text sounds, not what it says.
+It is draft 7. It has **not been scored**. These are the changes since draft 5:
+
+- With a style note, draft 5 wrote too short. It dropped an apology, some kind words and some offers of help, and it did not explain the tokens in text 5. The fact checker listed 12 small differences for it, against 7 for draft 4, 3 for Aboudjem's and 0 for blader's. The skill now says that the style note changes how a text sounds, not what it says.
+- The first try at that, draft 6, kept empty lines such as "you'll be back on your feet in no time". The skill now keeps a kind word only if it is about that person.
+- In a trial of the installed skill, it called a friend by a pet name meant for somebody else. Pet names now stay out of the style note.
 
 ## Limits
 
