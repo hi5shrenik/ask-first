@@ -91,3 +91,7 @@ This is a small test: five texts, one writing model, and AI judges. Claude helpe
 The rewriting rules in `rewrite/` are [Aboudjem's humanizer](https://github.com/Aboudjem/humanizer-skill), version 0.8.5, unchanged and used under its MIT licence (`rewrite/LICENSE`).
 
 The questions and the privacy step were created by Shrenik Shah and are under the licence in `LICENSE`.
+
+---
+
+Made by Shrenik Shah, founder and managing partner of [Kalviro Ventures](https://www.kalviroventures.com).
