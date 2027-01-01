@@ -34,7 +34,7 @@ Scores from different rounds should not be compared, because the texts are diffe
 ## What happened in each round
 
 1. **Failed.** It told a brother about rows at home that the sender had mentioned in an answer. Draft 2 got a privacy step.
-2. **Passed.** People found the questions hard to read, though, so draft 3 rewrote them.
+2. **Passed.** The author then found the questions hard to read, so they were rewritten for draft 3.
 3. **Passed its marks but lost to Aboudjem's on voice.** The privacy step had taken out an answer the reader needed. Draft 4 writes with the person's exact words and keeps the answer to a question in.
 4. **Passed.** One of the five texts was a real message from the author, and a judge turned out to have seen the answer to it. That text was left out before any score was opened, and it is not shown here. With it, the overall scores are 8.18, 7.12, 5.92 and 8.35. On four texts, the lead over Aboudjem's overall could be chance.
 5. **Passed.** Draft 5 learned each person's style from three of their messages. The other skills had no samples, because they did not ask for any. The judges compared the texts with two more messages that no writer had seen.
